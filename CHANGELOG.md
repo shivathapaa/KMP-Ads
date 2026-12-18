@@ -16,6 +16,8 @@ change to the `ads-bridge-ios` protocol is a major release.
 
 ### Changed
 
+- Android: Google Mobile Ads 25.6.0, which fixes a crash in `HsdpShimActivity` on a cold start or
+  after process death.
 - Built with Kotlin 2.5.0, Compose Multiplatform 1.13.0, Gradle 9.9.4 and AGP 9.5.3. See
   [docs/registry.md](docs/registry.md).
 

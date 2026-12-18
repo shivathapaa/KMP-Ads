@@ -32,7 +32,7 @@ app that consumes the library can already build against it.
 | minSdk | 24 | a library floor above an app's floor is a manifest-merger error |
 | AAR `minCompileSdk` | 35 | below compileSdk, so a consumer can lag. `ads-compose` users need 37.1 and AGP 9.1 anyway, from Compose's own AAR metadata |
 | JVM target | 11 | JVM-11 bytecode inlines into JVM 11 and 21 consumers; the reverse does not |
-| play-services-ads | 25.5.0 | `ads-admob-android` |
+| play-services-ads | 25.6.0 | `ads-admob-android`. 25.6.0 fixes a crash in `HsdpShimActivity` |
 | user-messaging-platform | 4.0.0 | `ads-admob-android` |
 | androidx activity-compose | 1.13.0 | sample only |
 | androidx lifecycle | 2.11.1 | sample only |

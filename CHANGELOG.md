@@ -3,6 +3,17 @@
 All notable changes to kmp-ads. The version scheme is [Semantic Versioning](https://semver.org); any
 change to the `ads-bridge-ios` protocol is a major release.
 
+## 2.1.0
+
+### Upgrading
+
+- **Kotlin 2.5 is the new floor.** kmp-ads is built with Kotlin 2.5.0, and an older compiler is not
+  guaranteed to read its iOS libraries. Stay on 2.0.1 until your build is on Kotlin 2.5.
+
+### Changed
+
+- Built with Kotlin 2.5.0, Gradle 9.9.4 and AGP 9.5.3. See [docs/registry.md](docs/registry.md).
+
 ## 2.0.1
 
 ### Fixed

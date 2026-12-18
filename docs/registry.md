@@ -20,7 +20,7 @@ app that consumes the library can already build against it.
 
 | Dependency | Version | Notes |
 |---|---|---|
-| Kotlin | 2.4.21 | a consumer's Kotlin must be able to read this klib metadata |
+| Kotlin | 2.5.0 | a consumer's Kotlin must be able to read this klib metadata; an older compiler is not guaranteed to read a newer klib |
 | Android Gradle Plugin | 9.5.3 | build only; the published metadata carries no AGP attribute |
 | Gradle wrapper | 9.9.4 | `distributionSha256Sum` pinned. 9.9.4 fixes GHSA-586q-8676-p43g and GHSA-882j-w269-vr32 |
 | Compose Multiplatform | 1.12.2 | `ads-compose`; `ui-test` at the same version for its iOS UI tests |

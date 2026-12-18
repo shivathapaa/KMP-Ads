@@ -73,6 +73,7 @@ private fun AdLogger.nonThrowing(): AdLogger =
         this
     } else {
         AdLogger { level, tag, message, cause ->
-            runCatching { log(level, tag, message, cause) }
+            // A logger that throws has nowhere left to report it: the failure is dropped.
+            val _ = runCatching { log(level, tag, message, cause) }
         }
     }

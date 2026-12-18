@@ -38,7 +38,7 @@ What you own vs. what the library owns:
 
 | Requirement | Version |
 |---|---|
-| Kotlin | 2.4 or newer |
+| Kotlin | 2.5 or newer |
 | Compose Multiplatform (`ads-compose`) | 1.12 or newer |
 | Android compileSdk | 35 or newer |
 | Android minSdk | 24 |

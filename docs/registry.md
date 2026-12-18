@@ -11,7 +11,7 @@ app that consumes the library can already build against it.
 | | |
 |---|---|
 | group | `io.github.shivathapaa.kmpads` |
-| version | 2.0.1 |
+| version | 2.1.0 |
 | bridge protocol (`KMPAdsProtocol.VERSION`) | 2 |
 | artifacts | `ads-core`, `ads-compose`, `ads-bridge-ios`, `ads-admob-android`, `ads-testing` |
 | repository | Maven Central |
@@ -66,3 +66,6 @@ for arm64 simulators only.
 3. Read Google's release notes for deprecations on both platforms. Prefer the replacement API as soon
    as the pinned floor has it: a deprecated call is a warning in every consumer's build.
 4. Re-check Google's demo ad unit ids and the SKAdNetwork identifier list; both change.
+5. Read the `META-INF/com/android/build/gradle/aar-metadata.properties` of each new Android
+   dependency (`minCompileSdk`, `minCompileMinorSdk`, `minAndroidGradlePluginVersion`). A transitive
+   floor is a consumer floor, and the README must state it.

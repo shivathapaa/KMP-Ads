@@ -15,6 +15,7 @@ to make that one irreversible step boring.
 |---|---|
 | Bug fix, internal refactor | patch |
 | New, source-compatible public API (a slot parameter, a provider, a sizing) | minor |
+| Raising a consumer floor (Kotlin, Compose Multiplatform, compileSdk) | minor |
 | **Any change to `ads-bridge-ios`** (`KMPAdsHost`, a callback, `KMPAdsProtocol`) | **major**, plus `KMPAdsProtocol.VERSION` |
 | A source-incompatible change to any other public API | major |
 

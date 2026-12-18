@@ -89,7 +89,7 @@ If your `google()` block uses a content filter, it must include `com.google.andr
 
 ```toml
 [versions]
-kmpads = "2.0.1"
+kmpads = "2.1.0"
 
 [libraries]
 kmpads-core          = { module = "io.github.shivathapaa.kmpads:ads-core",          version.ref = "kmpads" }

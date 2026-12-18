@@ -7,12 +7,21 @@ change to the `ads-bridge-ios` protocol is a major release.
 
 ### Upgrading
 
-- **Kotlin 2.5 is the new floor.** kmp-ads is built with Kotlin 2.5.0, and an older compiler is not
-  guaranteed to read its iOS libraries. Stay on 2.0.1 until your build is on Kotlin 2.5.
+- **New floors.** kmp-ads is built with Kotlin 2.5.0, and an older compiler is not guaranteed to
+  read its iOS libraries. `ads-compose` needs Compose Multiplatform 1.13, and through it compileSdk
+  37.1 and AGP 9.1 on Android. Stay on 2.0.1 until your build meets them. `ads-core` and
+  `ads-admob-android` still build against compileSdk 35.
+- The documentation understated the Android floor of `ads-compose` 2.0.x: Compose Multiplatform 1.12
+  already needed compileSdk 37 and AGP 9.1, not compileSdk 35.
 
 ### Changed
 
-- Built with Kotlin 2.5.0, Gradle 9.9.4 and AGP 9.5.3. See [docs/registry.md](docs/registry.md).
+- Built with Kotlin 2.5.0, Compose Multiplatform 1.13.0, Gradle 9.9.4 and AGP 9.5.3. See
+  [docs/registry.md](docs/registry.md).
+
+### Sample
+
+- Material 3 1.13.0 instead of an alpha, and compileSdk 37.1.
 
 ## 2.0.1
 

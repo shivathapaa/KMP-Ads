@@ -208,8 +208,8 @@ framework itself.
 | Requirement | Version |
 |---|---|
 | Kotlin | 2.5 or newer |
-| Compose Multiplatform (`ads-compose`) | 1.12 or newer |
-| Android | minSdk 24, compileSdk 35 or newer |
+| Compose Multiplatform (`ads-compose`) | 1.13 or newer |
+| Android | minSdk 24, compileSdk 35 or newer. With `ads-compose`, compileSdk 37.1 and AGP 9.1 or newer, which Compose itself requires |
 | iOS | Google Mobile Ads 13.7 and User Messaging Platform 3.1 or newer, through Swift Package Manager |
 
 ## License

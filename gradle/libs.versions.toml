@@ -1,13 +1,16 @@
 [versions]
 agp = "9.5.3"
 kotlin = "2.5.0"
-composeMultiplatform = "1.12.2"
-composeMaterial3 = "1.12.0-alpha03"
+composeMultiplatform = "1.13.0"
+composeMaterial3 = "1.13.0"
 coroutines = "1.11.0"
 serializationJson = "1.13.0"
 mavenPublish = "0.37.0"
 
 android-compileSdk = "37"
+# The compile SDK's minor release: Compose 1.13's Android libraries need API 37.1 to build against.
+# AGP takes it as `release(37) { minorApiLevel = 1 }`.
+android-compileSdkMinor = "1"
 android-minSdk = "24"
 android-aarMinCompileSdk = "35"
 

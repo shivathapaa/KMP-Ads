@@ -23,14 +23,14 @@ app that consumes the library can already build against it.
 | Kotlin | 2.5.0 | a consumer's Kotlin must be able to read this klib metadata; an older compiler is not guaranteed to read a newer klib |
 | Android Gradle Plugin | 9.5.3 | build only; the published metadata carries no AGP attribute |
 | Gradle wrapper | 9.9.4 | `distributionSha256Sum` pinned. 9.9.4 fixes GHSA-586q-8676-p43g and GHSA-882j-w269-vr32 |
-| Compose Multiplatform | 1.12.2 | `ads-compose`; `ui-test` at the same version for its iOS UI tests |
-| Compose Material 3 | 1.12.0-alpha03 | sample only; separate version line from Compose Multiplatform |
+| Compose Multiplatform | 1.13.0 | `ads-compose`; `ui-test` at the same version for its iOS UI tests |
+| Compose Material 3 | 1.13.0 | sample only; its own key, though it matches Compose Multiplatform from 1.13 |
 | kotlinx-coroutines | 1.11.0 | |
 | kotlinx-serialization-json | 1.13.0 | internal: the persisted policy state. Not 1.12.0, whose exception wrapping 1.13.0 reverted |
 | vanniktech maven-publish | 0.37.0 | publishing only |
-| compileSdk | 37 | |
+| compileSdk | 37.1 | `android-compileSdk` + `android-compileSdkMinor`; Compose 1.13's Android libraries need API 37.1 |
 | minSdk | 24 | a library floor above an app's floor is a manifest-merger error |
-| AAR `minCompileSdk` | 35 | below compileSdk, so a consumer can lag one SDK |
+| AAR `minCompileSdk` | 35 | below compileSdk, so a consumer can lag. `ads-compose` users need 37.1 and AGP 9.1 anyway, from Compose's own AAR metadata |
 | JVM target | 11 | JVM-11 bytecode inlines into JVM 11 and 21 consumers; the reverse does not |
 | play-services-ads | 25.5.0 | `ads-admob-android` |
 | user-messaging-platform | 4.0.0 | `ads-admob-android` |

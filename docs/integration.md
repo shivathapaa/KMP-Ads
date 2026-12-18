@@ -39,12 +39,16 @@ What you own vs. what the library owns:
 | Requirement | Version |
 |---|---|
 | Kotlin | 2.5 or newer |
-| Compose Multiplatform (`ads-compose`) | 1.12 or newer |
-| Android compileSdk | 35 or newer |
+| Compose Multiplatform (`ads-compose`) | 1.13 or newer |
+| Android compileSdk | 35 or newer; 37.1 or newer with `ads-compose` |
+| Android Gradle Plugin | 9.1 or newer with `ads-compose` |
 | Android minSdk | 24 |
 | JVM target | 11 or newer |
 | GoogleMobileAds (iOS, SPM) | 13.7 or newer |
 | GoogleUserMessagingPlatform (iOS, SPM) | 3.1 or newer, if the adapter imports `UserMessagingPlatform` |
+
+The higher Android floor of `ads-compose` is Compose's own: androidx Compose 1.13 asks for compileSdk
+37.1 and AGP 9.1 in its AAR metadata. `ads-core` and `ads-admob-android` do not pull Compose in.
 
 `ads-compose` has no `iosX64` target, because Compose Multiplatform publishes none.
 

@@ -70,7 +70,11 @@ subprojects {
         extensions.configure<KotlinMultiplatformAndroidComponentsExtension> {
             finalizeDsl { android: KotlinMultiplatformAndroidLibraryExtension ->
                 android.namespace = "$libraryGroup.${project.name.replace("-", "")}"
-                android.compileSdk = libs.versions.android.compileSdk.get().toInt()
+                android.compileSdk {
+                    version = release(libs.versions.android.compileSdk.get().toInt()) {
+                        minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
+                    }
+                }
                 android.minSdk = libs.versions.android.minSdk.get().toInt()
                 android.aarMetadata {
                     minCompileSdk = libs.versions.android.aarMinCompileSdk.get().toInt()

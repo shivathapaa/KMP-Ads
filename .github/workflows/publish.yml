@@ -21,7 +21,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
-      - uses: gradle/actions/wrapper-validation@v5
+      - uses: gradle/actions/wrapper-validation@v6
 
   verify-version:
     name: Verify release tag matches VERSION_NAME
@@ -65,7 +65,10 @@ jobs:
           java-version: 21
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v5
+        uses: gradle/actions/setup-gradle@v6
+        with:
+          # The MIT-licensed provider. v6's default caching is a separately licensed component.
+          cache-provider: basic
 
       - name: Publish all modules
         run: |

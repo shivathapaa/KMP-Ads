@@ -22,7 +22,10 @@ jobs:
           java-version: 21
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v5
+        uses: gradle/actions/setup-gradle@v6
+        with:
+          # The MIT-licensed provider. v6's default caching is a separately licensed component.
+          cache-provider: basic
 
       # The sample's frameworks are linked by the two iOS steps below, in debug only.
       - name: Build and test
